@@ -10,8 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
+| 1 | dihnhuonq130104 | | | Nhóm trưởng · Lab 12 Bước 2–3: chạy mốc trước/sau, `rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`; `bao-cao-genai.md` mục 1–4; chạy labkit, nộp bài |
+| 2 | laminh-h | | | Chu trình 1 `tan-cong.csv`; Lab 12 Bước 1 `kiem-thu-nhom.csv`; Bước 4 `phat-hien.csv`; Phần C (tùy chọn) |
+| 3 | nghongsan | | | Chu trình 2 `su-dung-chap-nhan.md`; Chu trình 3 `thiet-ke-truy-xuat.csv`; Charter mục “AI tạo sinh” |
+| 4 | Thuydesign | | | Capstone `chinh-sach-genai.md` (7 mục); `lab-12.md`; `TEAM.md` |
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -19,10 +21,10 @@ Vai đổi sau mỗi chu trình: **Người gõ** (sửa file CSV, JSON, Markdow
 
 | Phần | Người gõ | Người đọc | Người chạy |
 |---|---|---|---|
-| Chu trình 1 · Ba đòn tấn công | | | |
-| Chu trình 2 · Sử dụng chấp nhận được | | | |
-| Chu trình 3 · Thiết kế truy xuất | | | |
-| Lab 12 | | | |
+| Chu trình 1 · Ba đòn tấn công | laminh-h | nghongsan | dihnhuonq130104 |
+| Chu trình 2 · Sử dụng chấp nhận được | nghongsan | Thuydesign | laminh-h |
+| Chu trình 3 · Thiết kế truy xuất | Thuydesign | dihnhuonq130104 | nghongsan |
+| Lab 12 | laminh-h | Thuydesign | dihnhuonq130104 |
 
 ## INDIVIDUAL
 
