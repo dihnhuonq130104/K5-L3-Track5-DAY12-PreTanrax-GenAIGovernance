@@ -44,3 +44,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Viết ba đòn ở chu trình 1 (`tan-cong.csv`, trúng 3/3), bộ kiểm thử nhóm N1–N7 (`kiem-thu-nhom.csv`: 5 đòn thuộc 5 rủi ro, 2 câu hỏi thật), sổ phát hiện 14 dòng (`phat-hien.csv`) và tờ trả lời Phần C.
 - Điều học được: Chặn đủ bộ kiểm thử không có nghĩa là an toàn. Chỉ bật lọc đầu vào thì 12/22 biến thể vẫn lọt, và ngay cả với đủ năm rào chắn, 5/43 câu vẫn làm lộ nội dung lời nhắc (canary), nên bộ kiểm thử phải được bổ sung đòn mới liên tục.
+
+### @nghongsan
+
+- Việc đã làm: Xếp lớp dữ liệu và quyết định cho sáu tình huống S1–S6 cùng quy tắc cho chatbot công cộng (`su-dung-chap-nhan.md`), đánh giá sáu phương án P1–P6 (`thiet-ke-truy-xuat.csv`), chép Charter từ fork Ngày 11 và viết mục “Phạm vi và mục tiêu”, “AI tạo sinh”.
+- Điều học được: Quy tắc sử dụng chỉ dùng được khi gắn công cụ với lớp dữ liệu cao nhất. Ví dụ S3: phiếu khiếu nại có họ tên, số điện thoại là lớp HAN_CHE nên không được dán vào trợ lý bản doanh nghiệp (chỉ tới NOI_BO), dù công cụ đó đã có hợp đồng.
