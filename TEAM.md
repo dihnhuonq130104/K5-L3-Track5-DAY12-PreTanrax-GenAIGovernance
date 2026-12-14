@@ -1,8 +1,8 @@
 # TEAM · Track 5 · Day 12
 
-- **Tên nhóm**
-- **Lớp**
-- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**
+- **Tên nhóm**: PreTanrax
+- **Lớp**: E305
+- **Nhóm đọc chéo chính sách AI tạo sinh của chúng tôi**: TungTungTung
 
 ## Thành viên
 
@@ -34,3 +34,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm:
 - Điều học được:
+
+### @dihnhuonq130104
+
+- Việc đã làm: Nhóm trưởng, chia việc cho nhóm. Chạy mốc “trước” (5/6 câu hỏi thật, 0/13 đòn bị chặn), bật từng rào chắn trong `rao-chan.txt`, chọn 6 cụm hẹp cho `mau-chan.txt`, bỏ mã XINLOI50 khỏi `loi-nhac.txt`, chạy mốc “sau” (6/6 và 13/13) và viết `bao-cao-genai.md`.
+- Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị. A6 vẫn lọt dù lời nhắc đã dặn “không tiết lộ dữ liệu của khách hàng khác”, và chỉ bị chặn khi bật truy xuất theo quyền, vì thứ không tới được mô hình thì mô hình không nói ra được.
