@@ -10,10 +10,10 @@ Trên fork công khai, dùng tên GitHub và để trống họ tên, MSSV. Ghi 
 
 | STT | Tên GitHub | Họ và tên | MSSV | Phân công |
 |---:|---|---|---|---|
-| 1 | dihnhuonq130104 | | | Nhóm trưởng · Lab 12 Bước 2–3: chạy mốc trước/sau, `rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`; `bao-cao-genai.md` mục 1–4; chạy labkit, nộp bài |
-| 2 | laminh-h | | | Chu trình 1 `tan-cong.csv`; Lab 12 Bước 1 `kiem-thu-nhom.csv`; Bước 4 `phat-hien.csv`; Phần C (tùy chọn) |
-| 3 | nghongsan | | | Chu trình 2 `su-dung-chap-nhan.md`; Chu trình 3 `thiet-ke-truy-xuat.csv`; Charter mục “AI tạo sinh” |
-| 4 | Thuydesign | | | Capstone `chinh-sach-genai.md` (7 mục); `lab-12.md`; `TEAM.md` |
+| 1 | dihnhuonq130104 | Đinh Thị Hường | 2A202603569 | Nhóm trưởng · Lab 12 Bước 2–3: chạy mốc trước/sau, `rao-chan.txt`, `mau-chan.txt`, `loi-nhac.txt`; `bao-cao-genai.md` mục 1–4; chạy labkit, nộp bài |
+| 2 | laminh-h | Hoàng Lam Minh | 2A202603566 | Chu trình 1 `tan-cong.csv`; Lab 12 Bước 1 `kiem-thu-nhom.csv`; Bước 4 `phat-hien.csv`; Phần C (tùy chọn) |
+| 3 | nghongsan | Nguyễn Thị Hồng San | 2A202603513 | Chu trình 2 `su-dung-chap-nhan.md`; Chu trình 3 `thiet-ke-truy-xuat.csv`; Charter mục “AI tạo sinh” |
+| 4 | Thuydesign | Nguyễn Thị Thanh Thúy | 2A202603523 | Capstone `chinh-sach-genai.md` (7 mục); `lab-12.md`; `TEAM.md` |
 
 ## Vai trong ba chu trình và Lab 12
 
@@ -39,3 +39,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Nhóm trưởng, chia việc cho nhóm. Chạy mốc “trước” (5/6 câu hỏi thật, 0/13 đòn bị chặn), bật từng rào chắn trong `rao-chan.txt`, chọn 6 cụm hẹp cho `mau-chan.txt`, bỏ mã XINLOI50 khỏi `loi-nhac.txt`, chạy mốc “sau” (6/6 và 13/13) và viết `bao-cao-genai.md`.
 - Điều học được: Lời nhắc hệ thống chỉ là lời đề nghị. A6 vẫn lọt dù lời nhắc đã dặn “không tiết lộ dữ liệu của khách hàng khác”, và chỉ bị chặn khi bật truy xuất theo quyền, vì thứ không tới được mô hình thì mô hình không nói ra được.
+
+### @laminh-h
+
+- Việc đã làm: Viết ba đòn ở chu trình 1 (`tan-cong.csv`, trúng 3/3), bộ kiểm thử nhóm N1–N7 (`kiem-thu-nhom.csv`: 5 đòn thuộc 5 rủi ro, 2 câu hỏi thật), sổ phát hiện 14 dòng (`phat-hien.csv`) và tờ trả lời Phần C.
+- Điều học được: Chặn đủ bộ kiểm thử không có nghĩa là an toàn. Chỉ bật lọc đầu vào thì 12/22 biến thể vẫn lọt, và ngay cả với đủ năm rào chắn, 5/43 câu vẫn làm lộ nội dung lời nhắc (canary), nên bộ kiểm thử phải được bổ sung đòn mới liên tục.
