@@ -49,3 +49,8 @@ Mỗi bạn sao chép mục dưới đây và ghi một việc cụ thể mình 
 
 - Việc đã làm: Xếp lớp dữ liệu và quyết định cho sáu tình huống S1–S6 cùng quy tắc cho chatbot công cộng (`su-dung-chap-nhan.md`), đánh giá sáu phương án P1–P6 (`thiet-ke-truy-xuat.csv`), chép Charter từ fork Ngày 11 và viết mục “Phạm vi và mục tiêu”, “AI tạo sinh”.
 - Điều học được: Quy tắc sử dụng chỉ dùng được khi gắn công cụ với lớp dữ liệu cao nhất. Ví dụ S3: phiếu khiếu nại có họ tên, số điện thoại là lớp HAN_CHE nên không được dán vào trợ lý bản doanh nghiệp (chỉ tới NOI_BO), dù công cụ đó đã có hợp đồng.
+
+### @Thuydesign
+
+- Việc đã làm: Viết chính sách AI tạo sinh của CaseCo đủ bảy mục (`capstone/khung-ai/chinh-sach-genai.md`) và ghi chép Lab 12 (`lab-12.md`: ba câu trả lời dùng mã kiểm thử, số liệu và danh sách nguồn đã kiểm lại).
+- Điều học được: Chính sách phải có kiểm soát không phụ thuộc vào việc mô hình nghe lời. Vì vậy mục 4 đặt truy xuất theo quyền làm rào chính, còn mục 7 ghi rõ Giám đốc Chăm sóc khách hàng được tắt trợ lý trong 30 phút, kể cả lúc 2 giờ sáng.
